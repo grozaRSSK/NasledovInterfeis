@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="иконка.jpg" />
+    <None Remove="фигня переделать.png" />
+    <None Remove="ФОН ИНТЕРФЕЙС.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Student\Student.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="иконка.jpg" />
+    <Resource Include="фигня переделать.png" />
+    <Resource Include="ФОН ИНТЕРФЕЙС.jpg" />
+  </ItemGroup>
+
+</Project>

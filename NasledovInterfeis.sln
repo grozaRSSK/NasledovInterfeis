@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NasledovInterfeis", "NasledovInterfeis\NasledovInterfeis.csproj", "{3C7FC44D-1F93-4A10-B917-DA509271598B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Student", "Student\Student.csproj", "{A07337AB-E76A-45B4-9908-711DCCBD05C9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3C7FC44D-1F93-4A10-B917-DA509271598B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C7FC44D-1F93-4A10-B917-DA509271598B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C7FC44D-1F93-4A10-B917-DA509271598B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C7FC44D-1F93-4A10-B917-DA509271598B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A07337AB-E76A-45B4-9908-711DCCBD05C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A07337AB-E76A-45B4-9908-711DCCBD05C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A07337AB-E76A-45B4-9908-711DCCBD05C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A07337AB-E76A-45B4-9908-711DCCBD05C9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BC6D436C-861B-4C6D-8397-C5F3928F747E}
+	EndGlobalSection
+EndGlobal
